@@ -31,7 +31,9 @@ and sensor-based control systems.
 Developed a timer-based sequential control circuit for
 a rubber cutting operation.
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20072719.png)
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20073713.png)
 
 #### Working Principle
 
@@ -57,6 +59,11 @@ a rubber cutting operation.
 Developed a fan control circuit that allows operators
 to start and stop a fan from three different locations.
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20073735.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20073802.png)
+
+
 #### Working Principle
 
 - Three start inputs are connected in parallel.
@@ -81,6 +88,10 @@ to start and stop a fan from three different locations.
 Implemented a motor control circuit using two start
 buttons and two stop buttons.
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20074146.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20074210.png)
+
 #### Working Principle
 
 - Pressing either start button activates the motor.
@@ -103,6 +114,10 @@ buttons and two stop buttons.
 
 Developed a process fan control circuit using multiple
 input conditions and Boolean logic.
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20075258.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20075311.png)
 
 #### Operating Conditions
 
@@ -135,6 +150,10 @@ FAN = NOT(I1) AND (I2 OR I3) AND I5 AND I6
 Implemented a sequential control circuit using two
 switches, two control relays, and a pilot lamp.
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20080511.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20080543.png)
+
 #### Working Principle
 
 - Closing Switch 1 activates Control Relay 1 (CR1).
@@ -158,6 +177,10 @@ switches, two control relays, and a pilot lamp.
 
 Developed an interlocking control system for three
 machines, each having independent start and stop buttons.
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20082028.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20083403.png)
 
 #### System Requirements
 
@@ -196,6 +219,10 @@ machines, each having independent start and stop buttons.
 Developed an automatic water tank filling and draining
 system using high-level and low-level sensor signals.
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20111722.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20111755.png)
+
 #### Working Principle
 
 - The low-level signal activates the main inlet tap.
@@ -224,6 +251,10 @@ system using high-level and low-level sensor signals.
 
 Implemented a basic two-hand machine operation concept
 using left-hand and right-hand switch inputs.
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20112144.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20112707.png)
 
 #### Working Principle
 
@@ -259,6 +290,10 @@ and validated safety measures.
 Implemented a motor control circuit using two normally
 open switches and a sealing contact.
 
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20115119.png)
+
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20115136.png)
+
 #### Working Principle
 
 - Both Switch A and Switch B must initially be ON
@@ -279,12 +314,6 @@ open switches and a sealing contact.
 - Output Feedback Logic
 
 ---
-
-### Experiment 10: Automatic Room Lighting System
-
-Studied the requirements of an automatic lighting system
-for a house containing five rooms.
-
 
 
 #### Project Status
