@@ -290,7 +290,7 @@ and validated safety measures.
 Implemented a motor control circuit using two normally
 open switches and a sealing contact.
 
-![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20115119.png)
+![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20113100.png)
 
 ![SCREENSHOT](https://github.com/afnan-v-m/PLC-Industrial-Automation-Practical-Examples/blob/main/Screenshot%202026-12-29%20115136.png)
 
